@@ -1,0 +1,8 @@
+1:"$Sreact.fragment"
+2:I[5587,["523","static/chunks/25c8a87d-2a8437ecb748c55d.js","825","static/chunks/825-9c52ade45c60b289.js","372","static/chunks/372-1029e4fd80835ad6.js","837","static/chunks/837-d19cac67129e4e4b.js","28","static/chunks/app/projects/medical-ecommerce/page-9d6ebcecf165c7ed.js"],""]
+3:I[3669,["523","static/chunks/25c8a87d-2a8437ecb748c55d.js","825","static/chunks/825-9c52ade45c60b289.js","372","static/chunks/372-1029e4fd80835ad6.js","837","static/chunks/837-d19cac67129e4e4b.js","28","static/chunks/app/projects/medical-ecommerce/page-9d6ebcecf165c7ed.js"],"default"]
+4:I[887,[],"OutletBoundary"]
+5:"$Sreact.suspense"
+:HL["/portfoli_Aurora/_next/static/css/32e63883ce69fcde.css","style"]
+0:{"rsc":["$","$1","c",{"children":[["$","main",null,{"className":"page_page__CROZZ","children":["$","div",null,{"className":"page_inner__09RWZ","children":[["$","$L2",null,{"className":"page_backLink__anG_9","href":"/#projects","children":[["$","span",null,{"aria-hidden":"true","children":"←"}],"返回作品列表"]}],["$","div",null,{"className":"page_copy__0jppG","children":[["$","p",null,{"className":"page_eyebrow__m5hor","children":"E-COMMERCE REDESIGN"}],["$","h1",null,{"className":"page_title__c5mIO","children":"模拟实战：医疗类目详情页视觉重构"}],["$","div",null,{"className":"page_gallery__rdDWg","children":["$","$L3",null,{}]}]]}]]}]}],[["$","link","0",{"rel":"stylesheet","href":"/portfoli_Aurora/_next/static/css/32e63883ce69fcde.css","precedence":"next"}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Lo2WOCfL-hPxcbNXVy6J6"}
+6:null

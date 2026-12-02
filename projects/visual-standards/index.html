@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>视觉规范 | Aurora</title>
+  <link rel="stylesheet" href="/portfoli_Aurora/visual-navigation/nav.css?v=static-tones">
+  <script type="module" src="/portfoli_Aurora/visual-navigation/nav.js?v=brand-website"></script>
+  <style>
+    @font-face{font-family:MiSans;src:url('/portfoli_Aurora/fonts/MiSans-Regular.woff2') format('woff2');font-display:swap}
+    body{margin:0;background:#0c0c0c;color:#f3f1ee;font:16px/1.7 MiSans,system-ui,sans-serif}
+    main{width:min(90%,760px);margin:clamp(52px,9vw,120px) auto}
+    h1{font-size:clamp(36px,6vw,64px);line-height:1.15;margin:0 0 40px}
+    section{border-top:1px solid #ffffff24;padding:22px 0}
+    h2{font-size:18px;margin:0 0 14px}
+    p{color:#b5b2af;margin:0}
+    .swatches{display:flex;height:16px;max-width:280px;overflow:hidden;border-radius:4px;margin-bottom:12px}
+    .swatches span{flex:1;background:var(--swatch)}
+  </style>
+</head>
+<body>
+  <div id="visual-portfolio-navigation" data-tone="ink"></div>
+  <main>
+    <h1>视觉规范</h1>
+    <section>
+      <h2>字形</h2>
+      <p>MiSans 用于中文标题与正文。</p>
+    </section>
+    <section>
+      <h2>色彩与层次</h2>
+      <div class="swatches" aria-hidden="true"><span style="--swatch:#222226"></span><span style="--swatch:#59546e"></span><span style="--swatch:#d1cdf2"></span><span style="--swatch:#f4f3fa"></span></div>
+      <p>近黑底搭配柔白文字，淡紫用于强调。封面保留清晰细节，卡片以细边和投影区分层次。</p>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 66"><style>
+@media (prefers-reduced-motion:no-preference) {
+.body{transform-origin:40px 52px;animation:breathe 1.7s ease-in-out infinite alternate}
+.eye{transform-origin:40px 22px;animation:blink 4.1s infinite}
+.leaf{transform-origin:40px 8px;animation:sway 2.6s ease-in-out infinite alternate}
+.scarf{transform-origin:54px 34px;animation:sway 2s ease-in-out -.8s infinite alternate-reverse}
+@keyframes breathe{to{transform:scale(1.025,.965) rotate(-1.5deg)}}
+@keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.1)}}
+@keyframes sway{to{transform:rotate(7deg)}}
+}
+</style><defs><linearGradient id="coat" x2=".7" y2="1"><stop stop-color="#454342"/><stop offset=".55" stop-color="#252423"/><stop offset="1" stop-color="#111111"/></linearGradient></defs><g class="body" fill="#151515"><g stroke="#242322" stroke-width="4.5" stroke-linecap="round" fill="none"><path d="M22 40Q13 45 9 36"/><path class="feet" d="M25 50l-2 9 -4 1M55 50l2 9 4 1"/><path class="arm" d="M59 40Q68 44 72 34m-3 5 5-2"/></g><path id="silhouette" fill="url(#coat)" stroke="#171616" stroke-width="1.5" fill-rule="evenodd" d="M25 16Q30 4 41 5Q51 5 56 17Q61 30.5 66 44Q70 54 60 55Q53 57 50 48Q49 46 48 44Q40 44 32 44Q30.5 47 29 50Q26 57 18 54Q11 52 15 43Q20 29.5 25 16ZM37 35Q40 25 43 35Q44 37 41 37Q39.5 37 38 37Q36 37 37 35Q37 35 37 35Z" data-round="M24.121 15.004Q29.405 10.341 36.371 9.276Q43.337 8.21 49.773 11.08Q56.21 13.95 60.073 19.844Q63.936 25.738 63.999 32.784Q64.062 39.831 60.306 45.794Q56.549 51.756 50.166 54.741Q43.782 57.726 36.798 56.785Q29.814 55.845 24.447 51.278Q19.08 46.712 17.034 39.968Q14.988 33.225 16.912 26.446Q18.837 19.666 24.121 15.004ZM40 33Q40 33 40 33Q40 33 40 33Q40 33 40 33Q40 33 40 33Q40 33 40 33Z"/><g class="leaf"><path d="M40 9Q40 3 35 0Q28-5 22-3Q27 5 37 4" fill="#5d5957" stroke="#2d2b2a" stroke-width="1.3"/><path d="M25-2Q34 0 39 6" fill="none" stroke="#837e7a"/></g>
+<path class="scarf" d="M55 32Q66 35 74 26Q74 36 64 39L66 42Q59 42 53 36" fill="#ad5943" stroke="#713d30" stroke-width="1.2"/>
+<path d="M20 30Q38 39 57 29L59 33Q40 43 19 34Z" fill="#bb6c51" stroke="#704332" stroke-width="1"/>
+<path d="M22 38l-2 5m5-4-1 3m34-2 2 5" stroke="#98918c" stroke-linecap="round" opacity=".48"/>
+<g class="eye"><ellipse fill="white" cx="33" cy="22" rx="5" ry="6"/><ellipse fill="white" cx="47" cy="22" rx="5" ry="6"/><g id="pupils"><circle cx="34" cy="22" r="2.4"/><circle cx="48" cy="22" r="2.4"/></g></g></g></svg>

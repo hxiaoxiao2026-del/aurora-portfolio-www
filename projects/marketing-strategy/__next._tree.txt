@@ -1,0 +1,9 @@
+:HL["/portfoli_Aurora/_next/static/media/2fc25d966afabf49-s.p.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/portfoli_Aurora/_next/static/media/599eb0bb4b7b9e6f-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfoli_Aurora/_next/static/media/68a4e0676cb973c6-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfoli_Aurora/_next/static/media/a2266130ebfeb113-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfoli_Aurora/_next/static/media/a8e78d87e6366e67-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfoli_Aurora/_next/static/media/c1d169a3bf0be307-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/portfoli_Aurora/_next/static/css/38d2b56a740a1e9d.css","style"]
+:HL["/portfoli_Aurora/_next/static/css/5e12c1f4d9458666.css","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"projects","param":null,"prefetchHints":0,"slots":{"children":{"name":"marketing-strategy","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}}}},"staleTime":300,"buildId":"Lo2WOCfL-hPxcbNXVy6J6"}
