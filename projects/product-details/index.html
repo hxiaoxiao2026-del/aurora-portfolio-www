@@ -486,6 +486,7 @@
   }
 </style>
 <link rel="stylesheet" href="/portfoli_Aurora/visual-navigation/nav.css?v=static-tones"><script type="module" src="/portfoli_Aurora/visual-navigation/nav.js?v=brand-website"></script>
+<link rel="preload" as="image" href="images/0fdaedba162de9d81bfeaf14.cover.webp" fetchpriority="high">
 </head>
 <body>
 <div id="visual-portfolio-navigation"></div>
@@ -764,7 +765,8 @@
   });
   let active = panels[0];
   let requestedMode = 0;
-  let autoplay = !reducedMotion.matches;
+  const phoneViewport = matchMedia('(max-width: 768px)');
+  let autoplay = !reducedMotion.matches && !phoneViewport.matches;
   let reading = false;
   let gesture = null;
   let suppressClick = false;
@@ -844,7 +846,7 @@
   }
 
   function warmAdjacentCovers(panel, index) {
-    const offsets = [1, -1, 2, -2];
+    const offsets = phoneViewport.matches ? [1, -1] : [1, -1, 2, -2];
     function next() {
       if (panel !== active || panel.shown !== index || !offsets.length) return;
       const neighbor = wrap(index + offsets.shift(), panel.sources.length);
@@ -889,7 +891,7 @@
     pane.className = 'detail-pane';
     pane.append(cover);
     // 仍在首屏时用上一张已解码的封面叠化。快速重选时始终只保留一层旧画面。
-    if (previous && position < 3 && !reducedMotion.matches) {
+    if (previous && position < 3 && !reducedMotion.matches && !phoneViewport.matches) {
       const outgoing = panel.covers[panel.shown].image;
       outgoing.classList.add('detail-outgoing');
       outgoing.setAttribute('aria-hidden', 'true');
@@ -919,7 +921,7 @@
     panel.requestedDetail = index;
     if (panel.shown === index) return;
     const cover = prepareCover(panel, index);
-    if (!cover.pending) commitDetail(panel, index, cover.image);
+    if (!cover.pending || phoneViewport.matches || !panel.pane) commitDetail(panel, index, cover.image);
     else cover.pending.then(ready => {
       if (ready) commitDetail(panel, index, cover.image);
     });
@@ -1012,7 +1014,7 @@
     const panel = panels[index];
     const target = wrap(Math.round(panel.phase), panel.tiles.length);
     const cover = prepareCover(panel, target);
-    if (panel === active || panel.pane || !cover.pending) activateMode(index);
+    if (panel === active || panel.pane || !cover.pending || phoneViewport.matches) activateMode(index);
     else cover.pending.then(ready => {
       if (ready && requestedMode === index) activateMode(index);
     });
@@ -1049,7 +1051,7 @@
     const index = wrap(Math.round(target), total);
     panel.requestedDetail = panel.shown;
     prepareCover(panel, index);
-    if (immediate || reducedMotion.matches || Math.abs(offset) < .01) {
+    if (immediate || reducedMotion.matches || phoneViewport.matches || Math.abs(offset) < .01) {
       panel.travel = null;
       panel.phase = wrap(target, total);
       drawArc(panel);
