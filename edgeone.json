@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/portfoli_Aurora/*",
+      "destination": "/:splat"
+    }
+  ]
+}
