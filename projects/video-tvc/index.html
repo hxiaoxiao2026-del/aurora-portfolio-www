@@ -487,7 +487,7 @@
     let closing = false;
     const saveData = navigator.connection?.saveData === true;
     const observeHero = "IntersectionObserver" in window;
-    let heroWantsPlayback = !reducedMotion.matches && !saveData;
+    let heroWantsPlayback = false;
     let heroInView = !observeHero;
     let heroPosterReady = false;
     let pointerStartedOutside = false;
@@ -519,7 +519,7 @@
     });
     document.addEventListener("visibilitychange", syncHeroPlayback);
     reducedMotion.addEventListener("change", (event) => {
-      heroWantsPlayback = !event.matches && !saveData;
+      if (event.matches) heroWantsPlayback = false;
       syncHeroPlayback();
     });
 
@@ -613,8 +613,8 @@
         image.sizes = "(max-width: 530px) 81vw, (max-width: 640px) 432px, (max-width: 680px) 272px, (max-width: 1400px) 40vw, 560px";
         image.src = coverUrl(video, index, 640);
         card.addEventListener("pointerenter", (event) => {
-          if (video.preview === false || event.pointerType !== "mouse" || reducedMotion.matches || saveData) return;
-          previewTimer = window.setTimeout(() => startPreview(card, video, index), 160);
+          if (video.preview === false || event.pointerType !== "mouse" || reducedMotion.matches || saveData || navigator.connection?.effectiveType && navigator.connection.effectiveType !== "4g") return;
+          previewTimer = window.setTimeout(() => startPreview(card, video, index), 500);
         });
         card.addEventListener("pointerleave", stopPreview);
         card.style.setProperty("--tint", ["#565175", "#28615d", "#744355", "#40517b"][index % 4]);
