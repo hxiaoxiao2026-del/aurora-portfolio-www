@@ -391,6 +391,17 @@
   </template>
 
   <script>
+
+const mobileClips = new Set(["curated/10.mp4", "curated/14.mp4", "curated/15.mp4", "curated/16.mp4", "curated/3.mp4", "curated/4.mp4", "curated/9.mp4", "curated/deye-haiqing.mp4", "curated/first-opt.mp4", "curated/hero-mobile-opt.mp4", "curated/sf-sprint.mp4"].map(path => new URL(path, location.href).pathname));
+function preferredVideoSource(source) {
+  if (!matchMedia("(max-width: 768px) and (pointer: coarse)").matches &&
+      !navigator.connection?.saveData &&
+      !["slow-2g", "2g", "3g"].includes(navigator.connection?.effectiveType)) return source;
+  const url = new URL(source, location.href);
+  if (!mobileClips.has(url.pathname)) return source;
+  url.pathname = url.pathname.replace(/\.mp4$/, ".mobile.mp4");
+  return url.href;
+}
     const videos = [
   {
     "title": "A810 Plus 停车安防",
@@ -496,7 +507,7 @@
       if (heroPosterReady && heroWantsPlayback && heroInView && !lightbox.open && !document.hidden) {
         if (!hero.hasAttribute("src")) {
           const smallScreen = matchMedia("(max-width: 768px)").matches;
-          hero.src = smallScreen ? "curated/hero-mobile-opt.mp4" : "curated/hero-desktop-opt.mp4";
+          hero.src = preferredVideoSource(smallScreen ? "curated/hero-mobile-opt.mp4" : "curated/hero-desktop-opt.mp4");
         }
         hero.play().catch(() => {});
       } else {
@@ -661,8 +672,8 @@
       pointerStartedOutside = false;
       status.hidden = true;
       playerTitle.textContent = video.title;
-      player.poster = coverUrl(video, index, 1120);
-      player.src = video.source ?? (index === 0 ? "curated/first-opt.mp4" : `curated/${index + 1}.mp4`);
+      player.poster = coverUrl(video, index, matchMedia("(max-width: 768px)").matches ? 640 : 1120);
+      player.src = preferredVideoSource(video.source ?? (index === 0 ? "curated/first-opt.mp4" : `curated/${index + 1}.mp4`));
 
       lightbox.showModal();
       document.documentElement.classList.add("modal-open");

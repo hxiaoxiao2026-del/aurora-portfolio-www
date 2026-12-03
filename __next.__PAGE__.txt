@@ -1,10 +1,10 @@
 1:"$Sreact.fragment"
-2:I[1482,["974","static/chunks/app/page-0292ea1211a10ebe.js"],"SiteHeader"]
-3:I[7009,["974","static/chunks/app/page-0292ea1211a10ebe.js"],"HeroSection"]
-4:I[4759,["974","static/chunks/app/page-0292ea1211a10ebe.js"],"SkillsSection"]
-5:I[7293,["974","static/chunks/app/page-0292ea1211a10ebe.js"],"GlassFolders"]
-6:I[8492,["974","static/chunks/app/page-0292ea1211a10ebe.js"],"ExperienceSection"]
-7:I[7323,["974","static/chunks/app/page-0292ea1211a10ebe.js"],"ContactSection"]
+2:I[1482,["974","static/chunks/app/page-95fc1d5eb24311a2.js"],"SiteHeader"]
+3:I[7009,["974","static/chunks/app/page-95fc1d5eb24311a2.js"],"HeroSection"]
+4:I[4759,["974","static/chunks/app/page-95fc1d5eb24311a2.js"],"SkillsSection"]
+5:I[7293,["974","static/chunks/app/page-95fc1d5eb24311a2.js"],"GlassFolders"]
+6:I[8492,["974","static/chunks/app/page-95fc1d5eb24311a2.js"],"ExperienceSection"]
+7:I[7323,["974","static/chunks/app/page-95fc1d5eb24311a2.js"],"ContactSection"]
 8:I[887,[],"OutletBoundary"]
 9:"$Sreact.suspense"
 :HL["/portfoli_Aurora/_next/static/css/da310c0ed2419916.css","style"]

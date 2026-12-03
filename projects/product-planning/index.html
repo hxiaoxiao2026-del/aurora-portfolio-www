@@ -597,6 +597,17 @@ header nav button{white-space:nowrap;color:#424652}
 <script type="application/json" id="product-images">{"a400-pro":"assets-embedded/b0add9411f034494381da755.jpg","x800":"assets-embedded/dfae8bae6d3469ebbdf0aa7f.png","doorbell":"assets-embedded/90acf6afb6dbbfd8942f352a.jpg","fountain":"assets-embedded/b651d5dc5f427fe22cf458d4.jpg","m800":"assets-embedded/6c3874b37573dda5c2293916.jpg","bw400":"assets-embedded/173795d45fddd7053ff2090c.png","feeder":"assets-embedded/91c32c12655b377f240a4fb4.jpg","a810":"assets-embedded/a252dd2ab499ae8089ba04bd.png","peephole":"assets-embedded/0bd23242ad0cf65e1a307ba4.jpg","a810-plus":"assets-embedded/9b74fec910f909a4f82a4090.jpg","m500":"assets-embedded/67a56adc92c822533ed4d513.png","bw500":"assets-embedded/58deb416a3bc99aa558ad177.png"}</script>
 <script type="application/octet-stream" id="bw400-overview">assets-embedded/282637ff078a4ae6dbdd5c91.jpg</script>
 <script>
+
+const mobileClips = new Set(["A810-Plus-TVC-1080p.mp4", "a810-marketing/a810-film.mp4", "a810-plus-marketing/product-film.mp4", "assets-embedded/ecd26ee855752367a5e8ee30.mp4", "m500-media/father-and-daughter.mp4", "peephole-media/product-video.mp4", "x800-marketing/hall-gimbal.mp4", "x800-marketing/remote-security.mp4", "x800-marketing/super-4k.mp4"].map(path => new URL(path, location.href).pathname));
+function preferredVideoSource(source) {
+  if (!matchMedia("(max-width: 768px) and (pointer: coarse)").matches &&
+      !navigator.connection?.saveData &&
+      !["slow-2g", "2g", "3g"].includes(navigator.connection?.effectiveType)) return source;
+  const url = new URL(source, location.href);
+  if (!mobileClips.has(url.pathname)) return source;
+  url.pathname = url.pathname.replace(/\.mp4$/, ".mobile.mp4");
+  return url.href;
+}
 const productImages = JSON.parse(document.getElementById("product-images").textContent);
 const products = [
   {
@@ -978,7 +989,7 @@ function mediaButton(item) {
       full.controls = true;
       full.playsInline = true;
       full.poster = item.poster;
-      full.src = item.video;
+      full.src = preferredVideoSource(item.video);
       full.setAttribute("aria-label",item.title);
     } else if (item.pages) {
       preview.classList.add("gtm-page-dialog");
@@ -1769,7 +1780,7 @@ async function openDetail(product, source, trigger) {
       video.playsInline = true;
       video.preload = "none";
       video.poster = clip.poster;
-      video.src = clip.video;
+      video.src = preferredVideoSource(clip.video);
       video.setAttribute("aria-label",clip.title);
       videoSection.append(node("h2","","产品短片"),video);
       detail.addEventListener("close",() => video.pause(),{once:true});
@@ -1793,7 +1804,7 @@ async function openDetail(product, source, trigger) {
     video.setAttribute("aria-label",product.name + " 宣传视频");
     function playVideo() {
       if (!video.hasAttribute("src")) {
-        video.src = document.getElementById("fountain-video-data").textContent;
+        video.src = preferredVideoSource(document.getElementById("fountain-video-data").textContent);
       }
       video.play().catch(() => {});
     }
@@ -1859,6 +1870,13 @@ function renderSearch() {
   }) : [node("p","","没有找到匹配的产品。")]));
 }
 for (const button of nav.children) button.onclick = () => navigate(button.dataset.brand);
+for (const source of document.querySelectorAll("video > source")) {
+  const preferred = preferredVideoSource(source.src);
+  if (preferred !== source.src) {
+    source.src = preferred;
+    source.parentElement.load();
+  }
+}
 if (location.protocol !== "file:") $(".mark").href = new URL("../../#projects", location.href).href;
 $(".more").onclick = () => {
   visibleCategories = !visibleCategories;
