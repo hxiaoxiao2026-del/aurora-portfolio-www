@@ -1,6 +1,6 @@
 1:"$Sreact.fragment"
-2:I[594,["604","static/chunks/604-7234cf6668e2a533.js","185","static/chunks/app/projects/ecommerce-collection/page-ab810c2f581b5d4c.js"],""]
-3:I[6386,["604","static/chunks/604-7234cf6668e2a533.js","185","static/chunks/app/projects/ecommerce-collection/page-ab810c2f581b5d4c.js"],"PosterShowcase"]
+2:I[594,["604","static/chunks/604-7234cf6668e2a533.js","185","static/chunks/app/projects/ecommerce-collection/page-fb84d1e271ceee26.js"],""]
+3:I[6386,["604","static/chunks/604-7234cf6668e2a533.js","185","static/chunks/app/projects/ecommerce-collection/page-fb84d1e271ceee26.js"],"PosterShowcase"]
 4:I[887,[],"OutletBoundary"]
 5:"$Sreact.suspense"
 :HL["/portfoli_Aurora/visual-navigation/nav.css?v=poster-white","style"]

@@ -620,7 +620,13 @@ function preferredVideoSource(source) {
         const image = card.querySelector(".card-image");
         image.addEventListener("error", () => { image.hidden = true; });
         if (index === 2) image.style.objectPosition = "center 76%";
-        image.srcset = `${coverUrl(video, index, 640)} 640w, ${coverUrl(video, index, 1120)} 1120w`;
+        if (!fragment.childElementCount) {
+          image.loading = "eager";
+          image.fetchPriority = "high";
+        }
+        if (!matchMedia("(max-width: 768px)").matches) {
+          image.srcset = `${coverUrl(video, index, 640)} 640w, ${coverUrl(video, index, 1120)} 1120w`;
+        }
         image.sizes = "(max-width: 530px) 81vw, (max-width: 640px) 432px, (max-width: 680px) 272px, (max-width: 1400px) 40vw, 560px";
         image.src = coverUrl(video, index, 640);
         card.addEventListener("pointerenter", (event) => {

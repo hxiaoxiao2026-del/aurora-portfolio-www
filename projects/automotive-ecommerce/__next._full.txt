@@ -1,8 +1,8 @@
 1:"$Sreact.fragment"
 2:I[9630,[],""]
 3:I[1380,[],""]
-4:I[5587,["523","static/chunks/25c8a87d-2a8437ecb748c55d.js","825","static/chunks/825-9c52ade45c60b289.js","372","static/chunks/372-1029e4fd80835ad6.js","837","static/chunks/837-d19cac67129e4e4b.js","390","static/chunks/app/projects/automotive-ecommerce/page-871b63b5b00f3a92.js"],""]
-5:I[9371,["523","static/chunks/25c8a87d-2a8437ecb748c55d.js","825","static/chunks/825-9c52ade45c60b289.js","372","static/chunks/372-1029e4fd80835ad6.js","837","static/chunks/837-d19cac67129e4e4b.js","390","static/chunks/app/projects/automotive-ecommerce/page-871b63b5b00f3a92.js"],"default"]
+4:I[5587,["523","static/chunks/25c8a87d-2a8437ecb748c55d.js","825","static/chunks/825-9c52ade45c60b289.js","372","static/chunks/372-1029e4fd80835ad6.js","837","static/chunks/837-1e4992fd60939899.js","390","static/chunks/app/projects/automotive-ecommerce/page-871b63b5b00f3a92.js"],""]
+5:I[9371,["523","static/chunks/25c8a87d-2a8437ecb748c55d.js","825","static/chunks/825-9c52ade45c60b289.js","372","static/chunks/372-1029e4fd80835ad6.js","837","static/chunks/837-1e4992fd60939899.js","390","static/chunks/app/projects/automotive-ecommerce/page-871b63b5b00f3a92.js"],"default"]
 6:I[887,[],"OutletBoundary"]
 7:"$Sreact.suspense"
 a:I[887,[],"ViewportBoundary"]
