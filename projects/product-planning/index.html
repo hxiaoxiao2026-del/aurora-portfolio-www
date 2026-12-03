@@ -1859,7 +1859,7 @@ function renderSearch() {
   }) : [node("p","","没有找到匹配的产品。")]));
 }
 for (const button of nav.children) button.onclick = () => navigate(button.dataset.brand);
-if (location.protocol !== "file:") $(".mark").href = "/#projects";
+if (location.protocol !== "file:") $(".mark").href = new URL("../../#projects", location.href).href;
 $(".more").onclick = () => {
   visibleCategories = !visibleCategories;
   renderFilters();
