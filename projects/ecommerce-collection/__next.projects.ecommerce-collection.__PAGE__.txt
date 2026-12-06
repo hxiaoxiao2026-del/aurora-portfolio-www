@@ -3,7 +3,7 @@
 3:I[6386,["604","static/chunks/604-7234cf6668e2a533.js","185","static/chunks/app/projects/ecommerce-collection/page-fb84d1e271ceee26.js"],"PosterShowcase"]
 4:I[887,[],"OutletBoundary"]
 5:"$Sreact.suspense"
-:HL["/portfoli_Aurora/visual-navigation/nav.css?v=poster-white","style"]
-:HL["/portfoli_Aurora/_next/static/css/a0d35e7148d343a8.css","style"]
-0:{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"stylesheet","href":"/portfoli_Aurora/visual-navigation/nav.css?v=poster-white"}],["$","div",null,{"id":"visual-portfolio-navigation","data-tone":"light"}],["$","$L2",null,{"src":"/portfoli_Aurora/visual-navigation/nav.js?v=brand-website","type":"module"}],["$","main",null,{"className":"page_page__IHghY","children":["$","$L3",null,{}]}]],[["$","link","0",{"rel":"stylesheet","href":"/portfoli_Aurora/_next/static/css/a0d35e7148d343a8.css","precedence":"next"}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Lo2WOCfL-hPxcbNXVy6J6"}
+:HL["/visual-navigation/nav.css?v=poster-white","style"]
+:HL["/_next/static/css/a0d35e7148d343a8.css","style"]
+0:{"rsc":["$","$1","c",{"children":[[["$","link",null,{"rel":"stylesheet","href":"/visual-navigation/nav.css?v=poster-white"}],["$","div",null,{"id":"visual-portfolio-navigation","data-tone":"light"}],["$","$L2",null,{"src":"/visual-navigation/nav.js?v=brand-website","type":"module"}],["$","main",null,{"className":"page_page__IHghY","children":["$","$L3",null,{}]}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a0d35e7148d343a8.css","precedence":"next"}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"Lo2WOCfL-hPxcbNXVy6J6"}
 6:null

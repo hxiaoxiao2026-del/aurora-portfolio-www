@@ -1,2 +1,2 @@
-:HL["/portfoli_Aurora/_next/static/css/38d2b56a740a1e9d.css","style"]
+:HL["/_next/static/css/38d2b56a740a1e9d.css","style"]
 0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"_not-found","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"Lo2WOCfL-hPxcbNXVy6J6"}
